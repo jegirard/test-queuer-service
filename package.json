@@ -1,0 +1,43 @@
+{
+  "name": "test-queuer-service",
+  "version": "0.1.0",
+  "description": "Serialized test queue services with memory protection for TDD workflows. Includes queue servers for Vitest and Playwright, plus a macOS memory pressure watchdog.",
+  "keywords": [
+    "testing",
+    "tdd",
+    "vitest",
+    "playwright",
+    "queue",
+    "memory",
+    "watchdog",
+    "ci",
+    "test-runner"
+  ],
+  "license": "MIT",
+  "author": "",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bin": {
+    "tqs": "./bin/tqs.js",
+    "tqs-vitest": "./bin/vitest-queue.js",
+    "tqs-e2e": "./bin/e2e-queue.js",
+    "tqs-memwatch": "./bin/memwatch.sh"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "README.md",
+    "LICENSE"
+  ],
+  "main": "./lib/queue-server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "vitest-queue": "node bin/vitest-queue.js",
+    "e2e-queue": "node bin/e2e-queue.js"
+  },
+  "dependencies": {}
+}
